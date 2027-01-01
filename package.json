@@ -11,22 +11,22 @@
     "check": "astro check"
   },
   "dependencies": {
-    "@astrojs/rss": "^4.0.19",
-    "@fedify/cfworkers": "^2.4.1",
-    "@fedify/fedify": "^2.4.1",
+    "@astrojs/rss": "^4.0.20",
+    "@fedify/cfworkers": "^2.4.7",
+    "@fedify/fedify": "^2.4.7",
     "@js-temporal/polyfill": "^0.5.1",
-    "@noble/hashes": "1.8.0",
-    "astro": "^7.3.6",
-    "drizzle-orm": "^1.0.0-rc.5-5935859",
-    "marked": "^18.1.0",
-    "parse5": "^8.0.1",
+    "@noble/hashes": "2.5.1",
+    "astro": "^7.5.4",
+    "drizzle-orm": "^1.0.0-rc.6",
+    "marked": "^18.4.5",
+    "parse5": "^8.1.1",
     "zod": "^4.6.5"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.10",
-    "@astrojs/cloudflare": "^14.3.4",
-    "@astrojs/node": "^11.1.7",
-    "@types/node": "^26.6.4",
+    "@astrojs/check": "^0.9.12",
+    "@astrojs/cloudflare": "^15.0.1",
+    "@astrojs/node": "^11.2.3",
+    "@types/node": "^26.6.12",
     "typescript": "^6.0.3"
   }
 }
